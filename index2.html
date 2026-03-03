@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ms" dir="ltr">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>KUIZ MODUL 9</title>
+<style>
+:root{ --bg:#f6f8fa; --panel:#ffffff; --text:#24292f; --muted:#57606a; --primary:#0969da; --primary2:#1a7f37; --border: rgba(0,0,0,.10); --shadow: 0 10px 25px rgba(0,0,0,.15); --radius:16px; --sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; }
+*{ box-sizing:border-box; }
+body{ margin:0; font-family:var(--sans); background: radial-gradient(1200px 700px at 15% 10%, color-mix(in srgb, var(--primary) 12%, transparent), transparent 55%), linear-gradient(180deg, var(--bg), color-mix(in srgb, var(--bg) 90%, #000) 100%); color:var(--text); min-height:100vh; padding:20px; }
+.container{ max-width:800px; margin:0 auto; }
+.card{ background: var(--panel); border:1px solid var(--border); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden; }
+.header{ padding:20px; border-bottom:1px solid var(--border); background: color-mix(in srgb, var(--panel) 95%, #000); }
+.h1{ margin:0; font-size:22px; font-weight:800; }
+.p{ margin:6px 0 0; color:var(--muted); font-size:14px; }
+.body{ padding:20px; }
+.btn{ appearance:none; border:1px solid var(--border); background: color-mix(in srgb, var(--panel) 90%, #000); color:var(--text); padding:10px 16px; border-radius:12px; cursor:pointer; font-weight:700; font-size:14px; }
+.btn:hover{ filter:brightness(0.95); }
+.btn-primary{ border-color: transparent; color:#fff; background: linear-gradient(135deg, var(--primary), var(--primary2)); }
+.progress{ height:8px; border-radius:99px; background: rgba(0,0,0,0.05); overflow:hidden; margin-top:12px; }
+.bar{ height:100%; width:0%; background: var(--primary); transition: width 0.3s ease; }
+.qbox{ margin-top:20px; padding:20px; background: rgba(0,0,0,0.02); border-radius:14px; border:1px solid var(--border); }
+.qtitle{ font-size:16px; font-weight:700; margin-bottom:12px; line-height:1.4; }
+.opt{ display:flex; gap:10px; padding:12px; border:1px solid var(--border); border-radius:10px; background: var(--panel); margin-bottom:8px; cursor:pointer; align-items:center; }
+.opt:hover{ border-color: var(--primary); }
+.summary{ display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:20px; }
+.tile{ padding:16px; border:1px solid var(--border); border-radius:12px; background: var(--panel); text-align:center; }
+.kpi{ font-size:24px; font-weight:900; margin:0; }
+.badge{ padding:4px 10px; border-radius:99px; font-size:12px; font-weight:800; color:#fff; }
+.badge.ok{ background: var(--primary2); } .badge.no{ background: #ef4444; }
+.item{ padding:16px; border:1px solid var(--border); border-radius:12px; background: var(--panel); margin-bottom:12px; }
+.ans{ font-size:13px; margin:4px 0; }
+.muted{ color:var(--muted); }
+</style>
+</head>
+<body>
+<div class="container"><div class="card"><div class="header"><div class="h1">KUIZ MODUL 9</div><div class="p"></div><div class="progress"><div class="bar" id="bar"></div></div></div><div class="body" id="app"></div></div></div>
+<script>
+const DATA={"title":"KUIZ MODUL 9","desc":"","lang":"ms","randQ":true,"randA":true,"questions":[{"q":"Berdasarkan Modul Kepimpinan Pelajar, berapakah jumlah keseluruhan jam interaksi bagi kursus tersebut?","choices":["$20$ jam","$25$ jam","$30$ jam","$36$ jam"],"answerIndex":0,"explain":"Fikirkan tentang hasil darab bilangan sesi dengan tempoh masa bagi setiap sesi individu."},{"q":"Apakah peratusan kejayaan yang didakwa oleh pihak Israel dalam memintas peluru berpandu Iran?","choices":["$75\\%$","$85\\%$","$95\\%$","$100\\%$"],"answerIndex":0,"explain":"Cari nilai peratusan yang dianggap oleh jurukamera sebagai satu dakwaan yang munasabah."},{"q":"Dalam Topik $6$ Modul Kepimpinan Pelajar, apakah yang dimaksudkan dengan istilah 'Syaja’ah Adabiyyah'?","choices":["Kebijaksanaan dalam membuat keputusan","Kemahiran pengucapan awam","Keberanian","Ketelitian dalam analisis"],"answerIndex":0,"explain":"Istilah ini merujuk kepada kualiti dalaman yang membolehkan seseorang menghadapi cabaran atau menyatakan kebenaran."},{"q":"Manakah antara tugasan berikut yang diperuntukkan markah sebanyak $40\\%$ dalam kaedah penilaian modul?","choices":["Kuiz","Peperiksaan Akhir","Tugasan $1$ (Profil Pemimpin Pelajar)","Tugasan $2$ (Pelan Pembangunan Kepimpinan)"],"answerIndex":0,"explain":"Penilaian ini berkaitan terus dengan Hasil Pembelajaran ketiga yang melibatkan penghasilan perancangan."},{"q":"Mengapakah serangan peluru berpandu Iran ke atas Tel Aviv dianggap membawa kesan ngeri kepada penduduk awam?","choices":["Kerana serangan tertumpu kepada pangkalan tentera sahaja","Kerana peluru berpandu tersebut mengandungi bahan kimia terlarang","Kerana kegagalan pemintasan menyebabkan peluru berpandu mengena kawasan perumahan","Kerana sistem amaran awal tidak berfungsi"],"answerIndex":0,"explain":"Pertimbangkan apa yang berlaku apabila teknologi pemintasan gagal berfungsi di kawasan yang mempunyai kepadatan penduduk tinggi."},{"q":"Apakah yang perlu dijadikan sebagai 'orbit' dalam pembentukan kepimpinan pelajar mengikut modul tersebut?","choices":["Kemahiran Teknologi Maklumat","Fikrah Islam","Kecekapan Pengurusan Kewangan","Populariti Pelajar di Sekolah"],"answerIndex":0,"explain":"Cari istilah yang merujuk kepada kerangka pemikiran atau ideologi yang dinyatakan di bahagian akhir dokumen modul."},{"q":"Berdasarkan laporan video Forbes, berapakah jumlah minimum kematian yang dilaporkan akibat serangan peluru berpandu tersebut?","choices":["$5$ orang","$9$ orang","$15$ orang","$20$ orang"],"answerIndex":0,"explain":"Rujuk kepada angka yang dinyatakan dalam tajuk sumber video Forbes Breaking News."},{"q":"Dalam konteks 'Pembangunan Diri' (Topik $2$), manakah antara berikut merupakan salah satu daripada Kompetensi Pemimpin yang disenaraikan?","choices":["Kemahiran Memasak","Interpersonal Communication","Penyelidikan Saintifik","Sukan dan Rekreasi"],"answerIndex":0,"explain":"Fikirkan tentang kemahiran yang membolehkan seorang pemimpin berhubung dan bekerjasama dengan orang lain."},{"q":"Hasil Pembelajaran $2$ (HP2) dalam modul ini menekankan tentang keupayaan peserta untuk menjelaskan komponen dalam pengurusan program latihan. Apakah instrumen penilaian yang digunakan untuk menguji HP2?","choices":["Kuiz sahaja","Peperiksaan Akhir dan Tugasan $1$","Tugasan $2$ sahaja","Projek Khidmat Masyarakat"],"answerIndex":0,"explain":"Semak bahagian 'Kaedah Penilaian' untuk melihat pemetaan antara hasil pembelajaran dan jenis tugasan."},{"q":"Siapakah penulis bagi rujukan 'Efficient Leadership: A Systemic Model of Prophetic Thinking' yang digunakan dalam modul ini?","choices":["Hisham Altalib","Mustafa Masyhur","Jamal Badi","Yusuf bin Ismail"],"answerIndex":0,"explain":"Penulis ini dikaitkan dengan rujukan yang diterbitkan oleh IIUM Press pada tahun $2017$."}]}; const TEXT={"start":"Mula","next":"Seterusnya","prev":"Sebelumnya","finish":"Tamat","retake":"Ulang","review":"Semak satu demi satu","backToSummary":"Kembali ke ringkasan","score":"Markah anda","outOf":"daripada","correct":"Betul","wrong":"Salah","yourAnswer":"Jawapan anda","correctAnswer":"Jawapan betul","explanation":"Huraian","unanswered":"Tidak dijawab"}; const $=(s)=>document.querySelector(s);
+let state={mode:'start',idx:0,qs:[],ans:[]};
+function init(){
+  state.qs=DATA.questions.map(q=>({ ...q, shuffledChoices: q.choices.map((c,i)=>({c,i})), map: q.choices.map((_,i)=>i) }));
+  if(DATA.randA){ state.qs.forEach(q=>{ for(let i=q.shuffledChoices.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [q.shuffledChoices[i],q.shuffledChoices[j]]=[q.shuffledChoices[j],q.shuffledChoices[i]]; } q.map=q.shuffledChoices.map(x=>x.i); }); }
+  if(DATA.randQ){ for(let i=state.qs.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [state.qs[i],state.qs[j]]=[state.qs[j],state.qs[i]]; } }
+  state.ans=new Array(state.qs.length).fill(null); state.idx=0; renderStart();
+}
+function setBar(){ const p = state.mode==='quiz' ? (state.idx/state.qs.length)*100 : (state.mode==='start'?0:100); $('#bar').style.width=p+'%'; }
+function renderStart(){ state.mode='start'; setBar(); $('#app').innerHTML=`<div class="tile" style="margin-bottom:20px;"><div class="kpi">${state.qs.length}</div><div class="p">${TEXT.outOf} Questions</div></div><button class="btn btn-primary" style="width:100%" onclick="startQuiz()">${TEXT.start}</button>`; }
+window.startQuiz=()=>{ state.mode='quiz'; renderQuiz(); };
+function renderQuiz(){ setBar(); const q=state.qs[state.idx]; const choices = q.shuffledChoices.map((o,k)=>`<label class="opt"><input type="radio" name="o" value="${k}" ${state.ans[state.idx]===k?'checked':''}><div>${o.c}</div></label>`).join(''); const isLast = state.idx===state.qs.length-1; $('#app').innerHTML=`<div class="p" style="margin-bottom:10px;">Question ${state.idx+1} / ${state.qs.length}</div><div class="qbox"><div class="qtitle">${q.q}</div><div>${choices}</div></div><div style="display:flex; justify-content:space-between; margin-top:20px;"><button class="btn" onclick="nav(-1)" style="${state.idx===0?'visibility:hidden':''}">${TEXT.prev}</button><button class="btn btn-primary" onclick="nav(1)">${isLast?TEXT.finish:TEXT.next}</button></div>`; document.querySelectorAll('input[name="o"]').forEach(el=>{ el.onchange=(e)=>{ state.ans[state.idx]=parseInt(e.target.value); }; }); }
+window.nav=(d)=>{ if(d===1 && state.ans[state.idx]===null) return alert('Please select an answer'); if(d===1 && state.idx===state.qs.length-1) return finish(); state.idx+=d; renderQuiz(); };
+function finish(){ state.mode='result'; setBar(); let score=0; const list = state.qs.map((q,i)=>{ const userIdx = state.ans[i]; const realIdx = q.map[userIdx]; const isCor = realIdx === q.answerIndex; if(isCor) score++; const userText = userIdx!==null ? q.shuffledChoices[userIdx].c : TEXT.unanswered; const corText = q.choices[q.answerIndex]; return `<div class="item"><div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:8px;"><div style="font-weight:700;font-size:14px;margin-right:10px;">${q.q}</div><span class="badge ${isCor?'ok':'no'}">${isCor?TEXT.correct:TEXT.wrong}</span></div><div class="ans"><b>${TEXT.yourAnswer}:</b> ${userText}</div>${!isCor ? `<div class="ans"><b>${TEXT.correctAnswer}:</b> ${corText}</div>` : ''}${q.explain ? `<div class="p" style="font-size:12px;margin-top:8px;background:rgba(0,0,0,0.03);padding:8px;border-radius:8px;"><b>${TEXT.explanation}:</b> ${q.explain}</div>` : ''}</div>`; }).join(''); const pct = Math.round((score/state.qs.length)*100); $('#app').innerHTML=`<div class="summary"><div class="tile"><div class="kpi">${score}/${state.qs.length}</div><div class="p">${TEXT.score}</div></div><div class="tile"><div class="kpi">${pct}%</div><div class="p">Percentage</div></div></div><button class="btn btn-primary" style="width:100%;margin-bottom:20px;" onclick="init()">${TEXT.retake}</button><div>${list}</div>`; }
+init();
+</script>
+</body>
+</html>
